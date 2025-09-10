@@ -15,3 +15,5 @@ Performance & Absences → employee performance scores, average absences, and de
 Recruitment Insights → effectiveness of recruitment sources.
 
 The project demonstrates how SQL can be used as a powerful tool for HR analytics, enabling organizations to track employee trends, identify problem areas, and make data-driven decisions for workforce planning and retention.
+
+sharvari fulzele 
